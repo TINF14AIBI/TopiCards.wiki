@@ -13,7 +13,7 @@
 * Schrift
  * [x] Sans-Serif
 * Abbildungen
- * [ ] Abb. statt Abbildung unter Bildern
+ * [x] Abb. statt Abbildung unter Bildern
 * Zeitstrahl + Tabelle
  * [ ] Verkürzen Minimum von 1955 – 2025
  * [ ] Nummer zu Nr. und Datum verkleinern
