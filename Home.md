@@ -7,7 +7,7 @@
 * Fuß- & Kopfzeile
  * [x] Hintergrundfarbe
  * [ ] Weniger Rand oben/unten
- * [ ] Thema und Nummerierung durch Oberthema ersetzen
+ * [x] Thema und Nummerierung durch Oberthema ersetzen
 * Bullet-Points
  * [x] Zeilenabstand weniger
 * Schrift
