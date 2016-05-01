@@ -9,7 +9,7 @@
  * [ ] Weniger Rand oben/unten
  * [ ] Thema und Nummerierung durch Oberthema ersetzen
 * Bullet-Points
- * [ ] Zeilenabstand weniger
+ * [x] Zeilenabstand weniger
 * Schrift
  * [x] Sans-Serif
 * Abbildungen
