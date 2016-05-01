@@ -5,9 +5,7 @@
 * Überschrift
  * [ ] Größer
 * Fuß- & Kopfzeile
- * [ ] Hintergrundfarbe
- * [ ] „Autor:“ entfernen
- * [ ] „Letzte Bearbeitung“ entfernen
+ * [x] Hintergrundfarbe
  * [ ] Weniger Rand oben/unten
  * [ ] Thema und Nummerierung durch Oberthema ersetzen
 * Bullet-Points
@@ -15,7 +13,7 @@
 * Schrift
  * [x] Sans-Serif
 * Abbildungen
- * [ ] Halbe Größe mit Umlauf (siehe Hill)
+ * [ ] Abb. statt Abbildung unter Bildern
 * Zeitstrahl + Tabelle
  * [ ] Verkürzen Minimum von 1955 – 2025
  * [ ] Nummer zu Nr. und Datum verkleinern
@@ -28,18 +26,24 @@
 
 # ToDo-Inhalt
 * Tabelle
- * [ ] Mehr Inhalt (z.B. Sendeleistung, Modulation, Verschlüsselung, etc. pp.)
+ * Mehr Inhalt 
+  * Sendeleistung
+  * Modulation
+  * Verschlüsselung
+  * etc
 * Abbildungen
- * [ ] Benutzt immer Abb. Überall
- * [ ] Achtet darauf das Schriftgröße der Bilder mit Textgröße einigermaßen übereinstimmt
- * [ ] SELBST MACHEN
- * [ ] Logo Halbe größe rechts unter Übersicht
-* 
- * [ ] kursiv: Eigennamen
- * [ ] fett: Ein Wort wird das erste mal Abgekürzt erscheint hinter dem ausgeschriebenen
- * [ ] fußnote: URL’s für Organistionen
+ * Benutzt immer Abb. Überall
+ * Achtet darauf das Schriftgröße der Bilder mit Textgröße einigermaßen übereinstimmt
+ * SELBST MACHEN
+ * Logo Halbe größe rechts unter Übersicht
 * Formatierungshinweise
- * [ ] Abätze mit /-
+ * kursiv: Eigennamen
+ * fett: Ein Wort wird das erste mal Abgekürzt erscheint hinter dem ausgeschriebenen
+ * fußnote: URL’s für Organistionen
+ * Abätze mit /-
 * Zweitautor
- * [ ] Mit Komma getrennt hinter erstem Autor
-* http://www.woelky-grafik.de/download-material.html DIN Übersicht Heftchen von Eichler im Netz
+ * Mit Komma getrennt hinter erstem Autor
+* Sonstiges
+ * „Autor:“ entfernen
+ * „Letzte Bearbeitung“ entfernen
+ * http://www.woelky-grafik.de/download-material.html DIN Übersicht Heftchen von Eichler im Netz
