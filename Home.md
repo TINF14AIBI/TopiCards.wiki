@@ -12,6 +12,7 @@
  * [x] Zeilenabstand weniger
 * Schrift
  * [x] Sans-Serif
+ * [ ] Header/Footer Sans-Serif
 * Abbildungen
  * [x] Abb. statt Abbildung unter Bildern
 * Zeitstrahl + Tabelle
