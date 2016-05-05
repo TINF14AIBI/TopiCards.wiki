@@ -9,7 +9,7 @@
  * [x] Thema und Nummerierung durch Oberthema ersetzen
  * [x] Hintergrundfarbe
 * Literaturhinweise überarbeiten
- * [ ] Letze Bearbeitung bei Webquelle (Reihenfolge Datum ist Amerikanisch nicht deutsch)
+ * [x] Letze Bearbeitung bei Webquelle (Reihenfolge Datum ist Amerikanisch nicht deutsch)
 * Abbildungen
  * [x] Text kleiner
  * [x] Zeilenabstand vor Text kleiner
