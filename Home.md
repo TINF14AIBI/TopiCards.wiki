@@ -48,8 +48,8 @@
  * fett: Ein Wort wird das erste mal Abgekürzt erscheint hinter dem ausgeschriebenen
  * fußnote: URL’s für Organistionen
  * Abätze mit /-
- * Quellenverzeichnis Url ggfs. verkürzen, nur bis tld ?
-
+ * Quellenverzeichnis Url ggfs. verkürzen, nur bis tld?
+ * Reihenfolge Datum BiBTex
 * Zweitautor
  * Mit Komma getrennt hinter erstem Autor
 * Sonstiges
