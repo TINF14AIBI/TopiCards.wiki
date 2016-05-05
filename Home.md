@@ -1,29 +1,30 @@
 # ToDo-Design
-* Tabelle
- * [x] Zellen/Zeilen Hintergrundfarbe
- * [x] Rahmen wech
 * Überschrift
  * [ ] Größer
 * Fuß- & Kopfzeile
- * [x] Hintergrundfarbe
  * [ ] Weniger Rand oben/unten
  * [x] Thema und Nummerierung durch Oberthema ersetzen
-* Bullet-Points
- * [x] Zeilenabstand weniger
+ * [x] Hintergrundfarbe
 * Schrift
  * [x] Sans-Serif
  * [ ] Header/Footer Sans-Serif
-* Abbildungen
- * [x] Abb. statt Abbildung unter Bildern
-* Zeitstrahl + Tabelle
- * [ ] Verkürzen Minimum von 1955 – 2025
- * [ ] Nummer zu Nr. und Datum verkleinern
- * [ ] Zeitstrahl einfärben
- * [ ] Ggfs. sonstige Design überarbeiten
 * Literaturhinweise überarbeiten
  * [ ] Url ggfs. verkürzen
  * [ ] Letze Bearbeitung bei Webquelle (Reihenfolge Datum ist Amerikanisch nicht deutsch)
  * [ ] sonstiges
+* Zeitstrahl + Tabelle
+ * [ ] Nr. Datum zentrieren
+ * [ ] Kleine Bilder (Stern,Diamant) bei Nummer einfügen
+ * [x] Verkürzen Minimum von 1955 – 2025
+ * [x] Nummer zu Nr. und Datum verkleinern
+ * [x] Zeitstrahl einfärben
+* Tabelle
+ * [x] Zellen/Zeilen Hintergrundfarbe
+ * [x] Rahmen wech
+* Abbildungen
+ * [x] Abb. statt Abbildung unter Bildern
+* Bullet-Points
+ * [x] Zeilenabstand weniger
 
 # ToDo-Inhalt
 * Tabelle
