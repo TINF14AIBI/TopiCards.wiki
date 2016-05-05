@@ -9,7 +9,6 @@
  * [x] Thema und Nummerierung durch Oberthema ersetzen
  * [x] Hintergrundfarbe
 * Literaturhinweise überarbeiten
- * [ ] Url ggfs. verkürzen, nur bis tld ?
  * [ ] Letze Bearbeitung bei Webquelle (Reihenfolge Datum ist Amerikanisch nicht deutsch)
 * Abbildungen
  * [x] Text kleiner
@@ -49,6 +48,8 @@
  * fett: Ein Wort wird das erste mal Abgekürzt erscheint hinter dem ausgeschriebenen
  * fußnote: URL’s für Organistionen
  * Abätze mit /-
+ * Quellenverzeichnis Url ggfs. verkürzen, nur bis tld ?
+
 * Zweitautor
  * Mit Komma getrennt hinter erstem Autor
 * Sonstiges
