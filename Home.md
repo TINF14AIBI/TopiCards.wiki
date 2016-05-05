@@ -27,8 +27,8 @@
  * [x] Nummer zu Nr. und Datum verkleinern
  * [x] Zeitstrahl einfärben
 * Überschriften
- * [ ] "Technische Erläuterung" zu "Technologie"
- * [ ] "Anbieter und Gremien" zu "Hersteller und Standardisierung"
+ * [x] "Technische Erläuterung" zu "Technologie"
+ * [x] "Anbieter und Gremien" zu "Hersteller und Standardisierung"
 
 # ToDo-Inhalt
 * Steckbrief
