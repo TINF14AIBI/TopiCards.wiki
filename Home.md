@@ -1,8 +1,8 @@
 # ToDo-Design
 * Überschrift
- * [ ] Größer
+ * [x] Größer
 * Bullet-Points
- * [ ] Zeilenabstand weniger
+ * [x] Zeilenabstand weniger
 * Fuß- & Kopfzeile
  * [ ] Sans-Serif
  * [ ] Weniger Rand oben/unten
@@ -12,8 +12,8 @@
  * [ ] Url ggfs. verkürzen, nur bis tld ?
  * [ ] Letze Bearbeitung bei Webquelle (Reihenfolge Datum ist Amerikanisch nicht deutsch)
 * Abbildungen
- * [ ] Text kleiner
- * [ ] Zeilenabstand vor Text kleiner
+ * [x] Text kleiner
+ * [x] Zeilenabstand vor Text kleiner
  * [x] Abb. statt Abbildung unter Bildern
 * Tabelle
  * [x] Zellen/Zeilen Hintergrundfarbe
