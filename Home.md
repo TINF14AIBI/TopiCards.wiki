@@ -8,12 +8,6 @@
  * [ ] Weniger Rand oben/unten
  * [x] Thema und Nummerierung durch Oberthema ersetzen
  * [x] Hintergrundfarbe
-* Zeitstrahl + Tabelle
- * [ ] ??? Nr. Datum zentrieren
- * [ ] ??? Kleine Bilder (Stern,Diamant) bei Nummer einfügen 
- * [x] Verkürzen Minimum von 1955 – 2025
- * [x] Nummer zu Nr. und Datum verkleinern
- * [x] Zeitstrahl einfärben
 * Literaturhinweise überarbeiten
  * [ ] Url ggfs. verkürzen, nur bis tld ?
  * [ ] Letze Bearbeitung bei Webquelle (Reihenfolge Datum ist Amerikanisch nicht deutsch)
@@ -26,6 +20,12 @@
  * [x] Rahmen wech
 * Schrift
  * [x] Sans-Serif
+* Zeitstrahl + Tabelle
+ * [ ] ??? Nr. Datum zentrieren
+ * [ ] ??? Kleine Bilder (Stern,Diamant) bei Nummer einfügen 
+ * [x] Verkürzen Minimum von 1955 – 2025
+ * [x] Nummer zu Nr. und Datum verkleinern
+ * [x] Zeitstrahl einfärben
 * Überschriften
  * [ ] "Technische Erläuterung" zu "Technologie"
  * [ ] "Anbieter und Gremien" zu "Hersteller und Standardisierung"
