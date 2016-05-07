@@ -31,29 +31,33 @@
 
 # ToDo-Inhalt
 * Steckbrief
- * Mehr Inhalt 
+ * Mehr Inhalt, soviel wie möglich
   * Sendeleistung
   * Modulation
   * Verschlüsselung
   * Betriebsmodi
   * Leistung
-  * ......????
+  * Standards
+  * Multiplexing
 * Abbildungen
  * Benutzt immer Abb. Überall
- * Achtet darauf das Schriftgröße der Bilder mit Textgröße einigermaßen übereinstimmt
- * SELBST MACHEN
- * Logo Halbe größe rechts unter Übersicht
+ * Mehr technische Bilder!!!
+   * Achtet darauf das Schriftgröße der Bilder mit Textgröße einigermaßen übereinstimmt
+   * SELBST MACHEN, technischer
+   * Logo Halbe größe rechts unter Übersicht
 * Formatierungshinweise
- * kursiv: Eigennamen
- * fett: Ein Wort wird das erste mal Abgekürzt erscheint hinter dem ausgeschriebenen
- * fußnote: URL’s für Organistionen
+ * kursiv: Eigennamen (z.B. Firmenname/Organisation)
+ * fett: Ein Wort wird das erste mal Abgekürzt erscheint fett(ABK.) (AuSgEsChRiEbEn)->alle ABK. fett
+ * fußnote: URL’s für Organistionen/Firmen das erste mal hauptseite
  * Abätze mit /-
- * Letze Bearbeitung bei Webquelle (Reihenfolge Datum ist Amerikanisch nicht deutsch)
- * Reihenfolge Datum BiBTex
+ * Letze Bearbeitung bei Webquelle (in bibtex yyyy-mm-dd)
 * Zweitautor
  * Mit Komma getrennt hinter erstem Autor
-* Sonstiges
- * „Autor:“ entfernen
- * „Letzte Bearbeitung“ entfernen
 * Überschriften
  * GGfs. "Technische Erläuterung" zu "Technologie" oder "Anbieter und Gremien" zu "Hersteller und Standardisierung"
+*Zeitstrahl erneuern
+ * Stern Gründung o.ä.
+ * Raute Ende o.ä.
+ * Quadrat Eigenes Thema (oberhalb des Zeitstrahls)
+ * Kreis Allgemeines Thema zur Einordnung (unterhalb des Zeitstrahls)
+*
