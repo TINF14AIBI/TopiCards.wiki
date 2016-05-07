@@ -26,8 +26,8 @@
  * [x] Nummer zu Nr. und Datum verkleinern
  * [x] Zeitstrahl einfärben
 * Überschriften
- * [x] "Technische Erläuterung" zu "Technologie"
- * [x] "Anbieter und Gremien" zu "Hersteller und Standardisierung"
+ * [ ] zurück "Technische Erläuterung" zu "Technologie"
+ * [ ] zurück"Anbieter und Gremien" zu "Hersteller und Standardisierung"
 
 # ToDo-Inhalt
 * Steckbrief
@@ -48,7 +48,7 @@
  * fett: Ein Wort wird das erste mal Abgekürzt erscheint hinter dem ausgeschriebenen
  * fußnote: URL’s für Organistionen
  * Abätze mit /-
- * Quellenverzeichnis Url ggfs. verkürzen, nur bis tld?
+ * Letze Bearbeitung bei Webquelle (Reihenfolge Datum ist Amerikanisch nicht deutsch)
  * Reihenfolge Datum BiBTex
 * Zweitautor
  * Mit Komma getrennt hinter erstem Autor
