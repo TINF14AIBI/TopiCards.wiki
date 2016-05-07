@@ -56,5 +56,4 @@
  * „Autor:“ entfernen
  * „Letzte Bearbeitung“ entfernen
 * Überschriften
- * "Technische Erläuterung" zu "Technologie"
- * "Anbieter und Gremien" zu "Hersteller und Standardisierung"
+ * GGfs. "Technische Erläuterung" zu "Technologie" oder "Anbieter und Gremien" zu "Hersteller und Standardisierung"
